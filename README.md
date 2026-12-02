@@ -30,7 +30,7 @@
 | 原始目录 | `Java/28JavaPracticeDemos` |
 | 早期聚合仓库 | [`Java-Demo`](https://github.com/YuZhangWang/Java-Demo) |
 | 独立仓库 | [`JavaJavaPracticeDemos`](https://github.com/YuZhangWang/JavaJavaPracticeDemos) |
-| 配套博客 | [Java Practice Demos](https://yuzhang.wang/project-java-java-practice-demos/) |
+| 配套博客 | [Java Practice Demos](https://yuzhang.wang/274-java-java-practice-demos/) |
 
 ## 目录结构
 
@@ -134,7 +134,7 @@ public class Test0193
 
 ## 相关文章
 
-- 博客文章：[Java Practice Demos](https://yuzhang.wang/project-java-java-practice-demos/)
+- 博客文章：[Java Practice Demos](https://yuzhang.wang/274-java-java-practice-demos/)
 - GitHub 仓库：[JavaJavaPracticeDemos](https://github.com/YuZhangWang/JavaJavaPracticeDemos)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
